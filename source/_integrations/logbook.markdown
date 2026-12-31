@@ -13,7 +13,7 @@ The **Activity** integration also provides the [**Action history**](/docs/tools/
 
 ## Viewing activity in the Activity panel
 
-The **Activity** panel shows recorded changes and events in your home, with the most recent events first. You can narrow it down to the areas, devices, or entities you are interested in.
+The **Activity** panel shows recorded changes and events in your home, such as a new mode or target temperature on a thermostat, with the most recent events first. You can narrow it down to the areas, devices, or entities you are interested in.
 
 1. In the sidebar, select **Activity**.
    - On a wide screen, the **Sources** pane opens on the left.
